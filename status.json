@@ -1,11 +1,11 @@
 {
   "app": "obzvon-status",
   "v": "9.3",
-  "at": "2026-11-28T14:25:40.946Z",
+  "at": "2026-11-29T14:27:50.881Z",
   "result": "ok",
-  "commit": "495738f33b7dda17013c8df90c534a9d2dc1dcab",
+  "commit": "938b7fafe2367e90cfed8bcda25edf1c34926644",
   "branch": "main",
-  "notes": "прогон 47",
-  "run": "46154487931",
-  "url": "https://github.com/dect2868-debug/obzvon/actions/runs/46154487931"
+  "notes": "прогон 48",
+  "run": "46272842897",
+  "url": "https://github.com/dect2868-debug/obzvon/actions/runs/46272842897"
 }
